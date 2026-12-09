@@ -20,7 +20,7 @@ Core Settings:
 | JVS (Analogizer) | Off, Pads, P1 gun, P1 + P2 guns, P1 3D pad, P1 wheel |
 | JVS recoil | Off, Single (one 50 ms pulse a shot), Auto (50 ms on / 150 ms off while the trigger is held) |
 | Analogizer video | Off, RGBS (15 kHz), RGBHV (31 kHz, line doubled, no scanlines) |
-| JVS Profile (data slot) | a `jvs_*.bin` profile of `Assets/saturn/akoaysigod.Saturn/` |
+| JVS Profile (data slot) | a `jvs_*.bin` profile of `Assets/saturn/common/` |
 
 - **Init**: when JVS is on, the core resets the board twice a second apart, waits 3 s (a Sega 838-13683B ignores an
   address sent sooner), sets address 1, reads the identity and features, sends the profile's MAINID and vendor frames
@@ -36,8 +36,8 @@ Core Settings:
   (wheel): the pedals become B (accelerator) and A (brake) past half way.
 - **Recoil**: made from the trigger (console games never drive one): OUTPUT1 = the profile's base value, plus the
   player's recoil mask during the pulse.
-- **Profiles** (same 256-byte format and files as the other Analogizer JVS cores, see the jvs library's
-  `scripts/jvs_vendor.py`): `jvs_sega_recoil_test.bin` (Sega board: push 1 = trigger, recoil on outputs 1 / 2),
+- **Profiles** (same 256-byte format and files as the other Analogizer JVS cores): the core ships none, they come
+  from the [JVS profile library](https://github.com/sduponch/jvs) (`jvs_profiles.zip`, unzipped at the SD card root), e.g. `jvs_sega_recoil_test.bin` (Sega board: push 1 = trigger, recoil on outputs 1 / 2),
   `jvs_namco_timecrisis4.bin` (Namco NA-JV), `jvs_initiald8.bin` (Initial D8's 837-14572: steering CH0, accelerator
   CH1, brake CH2), `jvs_gun_p1.bin` (axes CH0 / CH1, push 1, no recoil). Loading a profile from the menu does not
   reset the game.
