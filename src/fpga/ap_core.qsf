@@ -873,4 +873,4 @@ set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to sram_lb_n
 set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to sram_dq[*]
 set_instance_assignment -name FAST_INPUT_REGISTER ON -to sram_dq[*]
 # (the build script appends NUM_PARALLEL_PROCESSORS and SEED)
-set_global_assignment -name SEED 9
+set_global_assignment -name SEED 1
