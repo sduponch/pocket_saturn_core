@@ -64,7 +64,7 @@
                 "name": "JVS Profile",
                 "id": 5,
                 "required": false,
-                "parameters": "0x203",
+                "parameters": "0x201",
                 "filename": "jvs_vendor.bin",
                 "extensions": [
                     "bin"
