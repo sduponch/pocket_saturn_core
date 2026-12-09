@@ -38,7 +38,7 @@ Core Settings:
   player's recoil mask during the pulse.
 - **Profiles** (same 256-byte format and files as the other Analogizer JVS cores): the core ships none, they come
   from the [JVS profile library](https://github.com/sduponch/jvs) (`jvs_profiles.zip`, unzipped at the SD card root), e.g. `jvs_sega_recoil_test.bin` (Sega board: push 1 = trigger, recoil on outputs 1 / 2),
-  `jvs_namco_timecrisis4.bin` (Namco NA-JV), `sega_initial_D_5678.bin` (Initial D 5 to 8, 837-14572: steering CH0, accelerator
+  `namco_timecrisis_4.bin` (Namco NA-JV), `sega_initial_D_5678.bin` (Initial D 5 to 8, 837-14572: steering CH0, accelerator
   CH1, brake CH2), `jvs_gun_p1.bin` (axes CH0 / CH1, push 1, no recoil). Loading a profile from the menu does not
   reset the game.
 - **Analogizer video**: the pins of the other Analogizer cores (bank 3 R + syncs, bank 2 G + blank, bank 1 B + DAC
